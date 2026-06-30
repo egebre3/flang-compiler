@@ -1,0 +1,12 @@
+// Custom Test 1: legal type usage that must compile cleanly.
+// - widening an integer into a real (r)
+// - integer-to-real coercion inside an arithmetic expression (total)
+// - a list whose declared type matches its elements (nums)
+// - an integer subscript and a real-typed body that matches the return type
+function main x: integer returns real;
+   r: real is 5;
+   total: real is 3 + 4.5;
+   nums: list of integer is (1, 2, 3);
+begin
+   r * total + nums(2);
+end;

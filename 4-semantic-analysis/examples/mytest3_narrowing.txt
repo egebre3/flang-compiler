@@ -1,0 +1,10 @@
+// Custom Test 3: widening is allowed, but narrowing and a real remainder are not.
+// - ok:  real is 7      widening integer -> real is permitted (no error)
+// - bad: integer is 9.5 narrowing real -> integer is illegal
+// - bad % 2.5           the remainder operator requires integer operands
+function main returns integer;
+   ok: real is 7;
+   bad: integer is 9.5;
+begin
+   bad % 2.5;
+end;

@@ -1,0 +1,16 @@
+// Custom Test 3: exercises all four error-recovery points in one program --
+// the function header, a variable declaration, a body statement, and a case
+// clause.  After each error the parser resynchronizes on the semicolon and
+// keeps going, so all four errors are reported.
+
+function main p integer returns integer;   // header: missing ':' before integer
+   q: integer is 4 + ;                      // variable: missing operand
+   r: integer is 7;
+begin
+   switch r is
+      case 1 => * 3;                        // case body: missing left operand
+      case 2 => 8;                          // a valid case in between
+      case => 9;                            // case: missing INT_LITERAL
+      others => r + q;
+   endswitch;
+end;

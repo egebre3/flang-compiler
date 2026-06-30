@@ -1,0 +1,22 @@
+-- Custom Test 1: real, hexadecimal, integer and character literals
+-- Targets requirements 7, 11, 12, 13 (real, hex, escapes) plus item 5 (--) comment
+
+function main returns real;
+   r1: real is 0.5;
+   r2: real is .25;
+   r3: real is 12.0;
+   r4: real is 3.14e0;
+   r5: real is .7E+10;
+   r6: real is 100.0e-3;
+   h1: integer is #ff;
+   h2: integer is #00AbCdEf;
+   i1: integer is 42;
+   c1: character is 'Z';
+   c2: character is '\t';
+   c3: character is '\b';
+   c4: character is '\r';
+   c5: character is '\f';
+   c6: character is '\n';
+begin
+   r1 + r2 ^ 2;
+end;

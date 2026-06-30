@@ -1,0 +1,10 @@
+// Custom Test 1: every arithmetic operator together with precedence.
+// ~3 + 4 * 5 - 16 / 2 % 5 ^ 2
+//   = (~3) + (4*5) - ((16/2) % (5^2))
+//   = -3 + 20 - (8 % 25)
+//   = -3 + 20 - 8
+//   = 9
+function main returns integer;
+begin
+   ~3 + 4 * 5 - 16 / 2 % 5 ^ 2;
+end;

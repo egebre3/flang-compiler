@@ -1,0 +1,9 @@
+// Custom Test 4: multiple invalid characters spread across several lines
+// Demonstrates per-line error queueing and the final error summary.
+
+function main returns integer;
+begin
+   7 @ 2;
+   a $ b ? c;
+   value `1`;
+end;

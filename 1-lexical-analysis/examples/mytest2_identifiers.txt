@@ -1,0 +1,19 @@
+// Custom Test 2: identifier rule (requirement 10)
+// Valid identifiers use single or double underscores between alphanumerics.
+// Invalid: triple underscores, leading underscore, trailing underscore.
+
+// --- Valid identifiers (no errors expected) ---
+a
+abc123
+count_1
+total__sum
+a_b__c_d2
+
+// --- Invalid: three consecutive underscores -> 3 lexical errors on the line ---
+bad___name
+
+// --- Invalid: leading underscore -> 1 lexical error ---
+_leading
+
+// --- Invalid: trailing underscore -> 1 lexical error ---
+trailing_

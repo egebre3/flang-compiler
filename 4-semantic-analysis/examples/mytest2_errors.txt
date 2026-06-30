@@ -1,0 +1,13 @@
+// Custom Test 2: three distinct semantic errors in one program.
+// - assigning a character to an integer variable     (Type Mismatch)
+// - a list whose elements are not all the same type   (List Element Types)
+// - switching on a character expression               (Switch Not Integer)
+function main returns integer;
+   flag: integer is 'x';
+   data: list of integer is (1, 2.0);
+begin
+   switch 'a' is
+      case 1 => 5;
+      others => 6;
+   endswitch;
+end;

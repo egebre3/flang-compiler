@@ -1,0 +1,11 @@
+// Custom Test 2: hexadecimal, real and character literals stored in variables,
+// then a left fold over a list literal used as the body.
+// h = #FF = 255, list (#FF, 16, 9) folds left with - :
+//   ((255 - 16) - 9) = 230
+function main returns integer;
+   h: integer is #FF;
+   r: real is 1.6e1;
+   c: character is '\t';
+begin
+   fold left - (h, r, c) endfold;
+end;

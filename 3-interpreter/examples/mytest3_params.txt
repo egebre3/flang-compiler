@@ -1,0 +1,15 @@
+// Custom Test 3: a command-line parameter drives an if / elsif / else chain
+// that returns a letter grade.  Run as:  ./compile < mytest3_params.txt 85
+// 85 is in [80, 90) so the result is 'B', whose value is 66.
+function main score: integer returns character;
+begin
+   if score >= 90 then
+      'A';
+   elsif score >= 80 then
+      'B';
+   elsif score >= 70 then
+      'C';
+   else
+      'F';
+   endif;
+end;

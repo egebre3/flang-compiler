@@ -1,0 +1,12 @@
+-- Custom Test 1: operator precedence and associativity
+-- Every expression below is syntactically legal; the point is that the grammar
+-- accepts them and parses them with the correct precedence/associativity.
+
+function main returns integer;
+   a: integer is 2 ^ 3 ^ 2;             -- ^ is right associative: 2 ^ (3 ^ 2)
+   b: integer is ~2 ^ 2;                -- ~ binds tighter than ^: (~2) ^ 2
+   c: integer is 10 - 3 - 2;            -- - is left associative: (10 - 3) - 2
+   d: integer is 2 + 3 * 4 ^ 2 % 5;     -- mixed: 2 + (((3 * (4^2)) % 5))
+begin
+   when ~a > 0 & b < 10 | !(c = 5) & d >= 1, a + b : c - d;
+end;
